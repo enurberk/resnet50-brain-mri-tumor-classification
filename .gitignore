@@ -1,0 +1,13 @@
+# Veri, model ağırlıkları, deney çıktıları ve geçici dosyalar
+outputs/
+dataset/
+data/
+*.keras
+*.weights.h5
+*.h5
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.env
